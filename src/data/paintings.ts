@@ -37,7 +37,7 @@ export const paintings: Painting[] = [
     image: "/images/paintings/IMG_3125.jpeg",
     size: "50 x 70 cm",
     medium: "Acrylic on canvas",
-    price: 530,
+    price: 400, 
     available: true,
     description: "A peaceful forest path where sunlight breaks through the trees, inviting you to slow down and breathe.",
     story: "This painting is about finding your way, even when you don't know exactly where the path will lead. The river flowing through the forest represents the quiet movement of life — always changing, but always finding its way forward. The sunlight breaking through the trees becomes a symbol of clarity and hope, reminding us that even in the most hidden places, there is always a way for the light to come through. I wanted this piece to feel like a moment of stillness — a place to pause, breathe, and keep going.",
@@ -49,7 +49,7 @@ export const paintings: Painting[] = [
     image: "/images/paintings/IMG_View.jpeg", // [PAINTING IMAGE]
     size: "60 x 80 cm",
     medium: "Acrylics on canvas",
-    price: 590, // [PAINTING PRICE]
+    price: 400, // [PAINTING PRICE]
     available: true,
     description: "would you like to take a seat?",
     story: "This painting was inspired by the simple beauty of a quiet morning — a warm cup of coffee, fresh flowers, and a view that makes you want to stay a little longer. Outside the window, the little castle and green landscape create a world that feels almost like a fairytale. I wanted this piece to capture that peaceful feeling of being completely at home, while still dreaming about the world beyond the window.",
@@ -129,7 +129,7 @@ export const paintings: Painting[] = [
     image: "/images/paintings/IMG_flowers.jpeg",
     size: "60 x 60 cm",
     medium: "Acrylic on canvas",
-    price: 300,
+    price: 200,
     available: false,
     description: "A violet flower still life",
     story: 
@@ -145,7 +145,7 @@ export const paintings: Painting[] = [
     image: "/images/paintings/IMG_5398.jpeg",
     size: "50 x 70 cm",
     medium: "Acrylic on canvas",
-    price: 300,
+    price: 200,
     available: true,
     description: "Are we coming or leaving?.",
     story: 
@@ -173,7 +173,7 @@ export const paintings: Painting[] = [
     image: "/images/paintings/IMG_3119.jpeg",
     size: "30 x 40 cm",
     medium: "Acrylic on canvas",
-    price: 150,
+    price: 80,
     available: true,
     description: "spring blooming in lavender.",
     story:  "I wanted this painting to capture that soft, almost dreamlike feeling of spring — when everything feels lighter, quieter, and full of possibility. The lavender tones, still water, and gentle landscape came together to create a place that feels almost unreal, like a memory of a perfect spring day. If spring were a painting, I think it would look a little like this.",
@@ -185,7 +185,7 @@ export const paintings: Painting[] = [
     image: "/images/paintings/IMG_3121.jpeg",
     size: "25 x 30cm",
     medium: "Acrylic on canvas",
-    price: 130,
+    price: 80,
     available: true,
     description: "looking beyond what we know",
     story: 
